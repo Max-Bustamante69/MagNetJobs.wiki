@@ -16,6 +16,7 @@ Employ TDD using Django's testing framework for back-end and Jest for front-end.
    - **Containers:** Use Docker to containerize the application, ensuring consistency across development and production environments.
    - **Monitoring:** Implement monitoring using tools like New Relic or Datadog to track performance and usage metrics.
 
-# **Navigation:** Link back to the Main Page and other relevant sections.
+# **Navigation:**
+ Link back to the Main Page and other relevant sections.
 
 ---
