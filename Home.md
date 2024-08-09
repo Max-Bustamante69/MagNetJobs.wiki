@@ -108,7 +108,7 @@ The Domain Model represents the core entities and relationships in MagNetJobs, s
 User Story Mapping helps in understanding the user’s journey, prioritizing features, and organizing the development process into manageable sprints.
 
 - **Epics:**  
-[List of Epics](./UserStoryMaping#Epicas:)
+[List of Epics](./User-Story-Maping#Epics:)
 
 - **Features:**  
 [Breakdown of Features](./Features.md)
