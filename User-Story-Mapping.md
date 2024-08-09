@@ -4,17 +4,17 @@
 
 ---
 
-**Overview:**
+#**Overview:**
 
 User Story Mapping organizes the development process by breaking down the user journey into Epics, Features, and User Stories. This ensures that all aspects of the user experience are covered and prioritized effectively.
 
-**Epics:**
+#**Epics:**
 
 - **Job Search:** The process by which users find and apply for jobs.
 - **Profile Management:** How users create and manage their profiles.
 - **User Interaction:** The various ways users can interact, including chat, forums, and posts.
 
-**Features:**
+#**Features:**
 
 Each Epic is broken down into specific features.
 
@@ -22,7 +22,7 @@ Each Epic is broken down into specific features.
 - **Profile Management:** Profile creation, skills endorsement, profile visibility settings.
 - **User Interaction:** Real-time messaging, forum discussions, post liking and commenting.
 
-**User Stories:**
+#**User Stories:**
 
 Each feature is further broken down into User Stories that detail the functionality from the user’s perspective.
 
