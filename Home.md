@@ -15,10 +15,10 @@ MagNetJobs is a cutting-edge social network designed to connect employers and jo
 [Vision Model](./VisionModel)
 
 - **Domain Model:**
-[Domain Model](./DomainModel.md)
+[Domain Model](./Domain-Model.md)
 
 - **User Story Mapping:**
-[User Story Mapping](./UserStoryMapping.md)
+[User Story Mapping](./User-Story-Mapping.md)
 
 ---
 
