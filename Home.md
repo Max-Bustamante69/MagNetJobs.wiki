@@ -2,7 +2,6 @@
 
 ---
 
-## **Main Page**
 
 **Title:** MagNetJobs Wiki
 
