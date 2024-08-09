@@ -12,13 +12,13 @@ Here's the revised version with proper links to the respective pages of the wiki
 MagNetJobs is a cutting-edge social network designed to connect employers and job seekers in a dynamic, user-friendly environment. The platform enables users to share job offers, create professional profiles, and engage with one another through chats, forums, and posts. This project aims to attract and retain users by providing an aesthetically pleasing interface and rich interaction capabilities, setting it apart from competitors like LinkedIn and Instagram.
 
 - **Project Vision:**
-[Vision Model](./VisionModel)
+[Vision Model](./Vision-Model)
 
 - **Domain Model:**
-[Domain Model](./Domain-Model.md)
+[Domain Model](./Domain-Model)
 
 - **User Story Mapping:**
-[User Story Mapping](./User-Story-Mapping.md)
+[User Story Mapping](./User-Story-Mapping)
 
 ---
 
