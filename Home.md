@@ -1,4 +1,4 @@
-Here's the revised version with the correct link formatting, using the reference provided:
+Here's the updated version with `.md` removed from all the links:
 
 ---
 
@@ -14,13 +14,13 @@ Here's the revised version with the correct link formatting, using the reference
 MagNetJobs is a cutting-edge social network designed to connect employers and job seekers in a dynamic, user-friendly environment. The platform enables users to share job offers, create professional profiles, and engage with one another through chats, forums, and posts. This project aims to attract and retain users by providing an aesthetically pleasing interface and rich interaction capabilities, setting it apart from competitors like LinkedIn and Instagram.
 
 - **Project Vision:**  
-[Vision Model](./Vision-Model.md)
+[Vision Model](./Vision-Model)
 
 - **Domain Model:**  
-[Domain Model](./Domain-Model.md)
+[Domain Model](./Domain-Model)
 
 - **User Story Mapping:**  
-[User Story Mapping](./User-Story-Mapping.md)
+[User Story Mapping](./User-Story-Mapping)
 
 ---
 
@@ -88,7 +88,7 @@ Plans for future enhancements include AI-driven job matching, video interviews, 
 The Vision Model outlines the purpose, goals, and key features of MagNetJobs, ensuring alignment between stakeholders and developers.
 
 - **Vision Board:**  
-[Detailed Vision Board](./VisionBoard.md)
+[Detailed Vision Board](./VisionBoard)
 
 ---
 
@@ -98,10 +98,10 @@ The Vision Model outlines the purpose, goals, and key features of MagNetJobs, en
 The Domain Model represents the core entities and relationships in MagNetJobs, serving as the blueprint for the database schema and application logic.
 
 - **Class Diagram:**  
-[Class Diagram](./ClassDiagram.md)
+[Class Diagram](./ClassDiagram)
 
 - **Entity Descriptions:**  
-[Entity Descriptions](./EntityDescriptions.md)
+[Entity Descriptions](./EntityDescriptions)
 
 ---
 
@@ -111,13 +111,13 @@ The Domain Model represents the core entities and relationships in MagNetJobs, s
 User Story Mapping helps in understanding the user’s journey, prioritizing features, and organizing the development process into manageable sprints.
 
 - **Epics:**  
-[List of Epics](./Epics.md)
+[List of Epics](./Epics)
 
 - **Features:**  
-[Breakdown of Features](./Features.md)
+[Breakdown of Features](./Features)
 
 - **User Stories:**  
-[Detailed User Stories](./UserStories.md)
+[Detailed User Stories](./UserStories)
 
 ---
 
@@ -127,10 +127,10 @@ User Story Mapping helps in understanding the user’s journey, prioritizing fea
 Detailed instructions on how to contribute to MagNetJobs, including coding standards, pull request guidelines, and issue tracking procedures.
 
 - **Code of Conduct:**  
-[Code of Conduct](./CodeOfConduct.md)
+[Code of Conduct](./CodeOfConduct)
 
 - **Issue Tracking:**  
-[Issue Tracking](./IssueTracking.md)
+[Issue Tracking](./IssueTracking)
 
 ---
 
