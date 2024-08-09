@@ -2,9 +2,9 @@
 
 ---
 
-## **Title:** MagNetJobs Wiki
 
-### **Sections:**
+
+**Sections:**
 
 ### 1. **Introduction**
 
