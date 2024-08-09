@@ -1,4 +1,4 @@
-### **MagNetJobs Wiki**
+# **MagNetJobs Wiki**
 
 ---
 
@@ -6,12 +6,12 @@
 
 **Sections:**
 
-### 1. **Introduction**
+## 1. **Introduction**
 
-#### - **Overview:**
+- **Overview:**
 MagNetJobs is a cutting-edge social network designed to connect employers and job seekers in a dynamic, user-friendly environment. The platform enables users to share job offers, create professional profiles, and engage with one another through chats, forums, and posts. This project aims to attract and retain users by providing an aesthetically pleasing interface and rich interaction capabilities, setting it apart from competitors like LinkedIn and Instagram.
 
-#### - **Project Vision:**
+- **Project Vision:**
 [Vision Model](#vision-model)
 
 - **Domain Model:**
@@ -22,7 +22,7 @@ MagNetJobs is a cutting-edge social network designed to connect employers and jo
 
 ---
 
-### 2. **Project Overview**
+## 2. **Project Overview**
 
 - **Mission Statement:**
 To create a platform that enhances the job search and hiring process by fostering meaningful connections between employers and job seekers through innovative, engaging features.
@@ -35,7 +35,7 @@ While platforms like LinkedIn and Instagram offer job posting and networking fea
 
 ---
 
-### 3. **Architecture**
+## 3. **Architecture**
 
 - **Technology Stack:**
 The platform will be built using Django as the back-end framework, with either SQL or NoSQL as the database solution depending on specific needs (detailed below). Bootstrap or Tailwind will be used for front-end styling.
@@ -54,7 +54,7 @@ The project will be deployed on cloud platforms like AWS or Google Cloud, utiliz
 
 ---
 
-### 4. **Development Guidelines**
+## 4. **Development Guidelines**
 
 - **Coding Standards:**
 The project will adhere to PEP 8 for Python and AirBnB’s JavaScript style guide. These coding standards ensure consistency and readability across the codebase.
@@ -70,7 +70,7 @@ GitHub Actions will be used to set up CI/CD pipelines that automatically run tes
 
 ---
 
-### 5. **Features**
+## 5. **Features**
 
 - **Core Features:**
 The platform will include job posting, profile creation, real-time chat, forums, and a post feed. These features will be designed to foster a community of professionals who can easily connect and interact.
@@ -80,7 +80,7 @@ Plans for future enhancements include AI-driven job matching, video interviews, 
 
 ---
 
-### 6. **Vision Model**
+## 6. **Vision Model**
 
 - **Introduction:**
 The Vision Model outlines the purpose, goals, and key features of MagNetJobs, ensuring alignment between stakeholders and developers.
@@ -92,7 +92,7 @@ The Vision Model outlines the purpose, goals, and key features of MagNetJobs, en
 
 ---
 
-### 7. **Domain Model**
+## 7. **Domain Model**
 
 - **Introduction:**
 The Domain Model represents the core entities and relationships in MagNetJobs, serving as the blueprint for the database schema and application logic.
@@ -107,7 +107,7 @@ The Domain Model represents the core entities and relationships in MagNetJobs, s
 
 ---
 
-### 8. **User Story Mapping**
+## 8. **User Story Mapping**
 
 - **Introduction:**
 User Story Mapping helps in understanding the user’s journey, prioritizing features, and organizing the development process into manageable sprints.
@@ -125,7 +125,7 @@ User Story Mapping helps in understanding the user’s journey, prioritizing fea
 
 ---
 
-### 9. **Contributing**
+## 9. **Contributing**
 
 - **Guidelines for Contributors:**
 Detailed instructions on how to contribute to MagNetJobs, including coding standards, pull request guidelines, and issue tracking procedures.
