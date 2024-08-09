@@ -1,4 +1,4 @@
-Here's the revised version without the numbers but with the titles and anchor `#`:
+
 
 ---
 
