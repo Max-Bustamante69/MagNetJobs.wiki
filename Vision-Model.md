@@ -3,8 +3,9 @@
 # **Vision Model Page**
 
 **Sections:**
-##1. **Overview:** The Vision Model is a strategic tool that clarifies the purpose of MagNetJobs, identifies the target audience, and sets clear business goals.
-##2. **Vision Board:**
+## 1. **Overview:** 
+The Vision Model is a strategic tool that clarifies the purpose of MagNetJobs, identifies the target audience, and sets clear business goals.
+## 2. **Vision Board:**
    - **Vision:** MagNetJobs aims to become the premier platform for connecting employers and job seekers by providing an intuitive, engaging, and aesthetically pleasing environment where users can easily interact and build professional relationships.
    - **Target Group:** The primary users include employers seeking talented candidates, job seekers looking for opportunities, and professionals wanting to expand their networks.
    - **Needs:**
@@ -17,6 +18,7 @@
      - **Revenue Generation:** Monetize the platform through premium features, job posting fees, and targeted advertisements.
      - **Brand Recognition:** Establish MagNetJobs as a trusted and recognized brand in the job search and professional networking space.
 
-##**Navigation:** Link back to the Main Page and Domain Model.
+## **Navigation:** 
+Link back to the Main Page and Domain Model.
 
 ---
