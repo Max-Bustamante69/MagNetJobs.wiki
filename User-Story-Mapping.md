@@ -15,6 +15,7 @@ Each feature is further broken down into User Stories that detail the functional
    - **Profile Management Example:** As a user, I want to update my profile picture so that my profile is more personalized.
    - **User Interaction Example:** As a user, I want to send messages to other users so that I can network with professionals in my industry.
 
-# **Navigation:** Link back to the Main Page and other relevant pages.
+# **Navigation:**
+ Link back to the Main Page and other relevant pages.
 
 ---
