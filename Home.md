@@ -6,7 +6,6 @@ Here's the updated version with `.md` removed from all the links:
 
 ---
 
-**Sections:**
 
 ## **Introduction**
 
