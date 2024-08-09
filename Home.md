@@ -117,7 +117,7 @@ User Story Mapping helps in understanding the user’s journey, prioritizing fea
 [Breakdown of Features](./User-Story-Mapping#features)
 
 - **User Stories:**  
-[Detailed User Stories](./User-Story-Mapping#epics)
+[Detailed User Stories](./User-Story-Mapping#user-stories)
 
 ---
 
