@@ -10,7 +10,7 @@
 * News
 ![image](https://github.com/user-attachments/assets/e33849ab-e5c2-49e9-9da6-4184d35d1bea)
 
-*Chats
+* Chats
 ![image](https://github.com/user-attachments/assets/a18e235e-291e-4bd0-9bfd-6840034e853c)
 
 
