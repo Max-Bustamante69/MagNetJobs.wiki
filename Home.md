@@ -16,4 +16,4 @@ MagNetJobs provides a social network to integrate into the MAGNETO job network e
 
 # Deliverables 
 
-1. [Generalities and Sketches](#)
+1. [Generalities and Sketches](Deliverable_1)
