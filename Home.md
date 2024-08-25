@@ -4,6 +4,16 @@ MagNetJobs provides a social network to integrate into the MAGNETO job network e
 
 # Team members
 
-> Maximiliano Bustamante García _ Scrum master
-> 
-> Ana Sofia Alfonso Moncada _ Team member
+*  Maximiliano Bustamante García _ Scrum master
+
+*  Jhon Freddy Alzate Duque_ Team memeber
+
+*  Valeria Hornung Urrego _ Team member
+
+*  Ana Sofia Alfonso Moncada _ Team member
+
+*  MAGNETO _ Product owner
+
+# Deliverables 
+
+1. [Generalities and Sketches](#)
