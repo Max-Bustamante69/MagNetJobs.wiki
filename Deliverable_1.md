@@ -2,8 +2,8 @@
 >*  [1.1.	Problem description and solution (software)](#)
 >*  [1.3.	Context and objective public](#)	
 >*  [1.4.	Interaction process description](#)
-## [Section 2.	Background scanning and similar applications](#)	
-## [Section 3: Product vision, User Story Mapping and Product backlog](#)
+## [Section 2.	Background scanning and similar applications	
+## Section 3: Product vision, User Story Mapping and Product backlog](#)
 >*  [3.1.	Product vision and User Story mapping](#)
 ## [Section 4. Initial Sketches](#)
 ## [Section 5. High level diagram](#)
