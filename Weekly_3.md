@@ -7,15 +7,13 @@
 > > * 26/08/24 implementation of the pytesseract python library for OCR
 > > * 27/08/24 implementation of the Character recognition with Pytesseract
 > > * 29/08/24 finish the implementation of text recogniton
-> > * 30/08/24 start with the image transcription implementation
-
 
 
 > Week Schedule: 
-> > * 02/09/24 weekly meeting, drafting of sixth weekly report
-> > * 07/09/24 Preparation for deliverable 2 presentation
-> > * 07/09/24 Publication of deliverable 2 on git hub's wiki
-> > * 08/09/24 Final details and last push of the funtionalities of the project before secondo deliverable 
+> > * 09/09/24 drafting of third weekly
+> > * 10/09/24 ER diagram drafting for second deliverable 
+> >
+
 
 
 > To improve: 
