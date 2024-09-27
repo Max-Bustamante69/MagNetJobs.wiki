@@ -52,14 +52,10 @@
 > > * 29/08/24 start the change languages functionality for text translation implementation
 
 > Week Schedule
-> > * 02/09/24 weekly meeting, drafting of sixth weekly report
-> > * 03/09/24 continue with the change languages functionality for text translation implementation
-> > * 04/09/24 Locate change languages button on home interface
-> > * 05/09/24 First diagram for deliverable 2 creation
-> > * 06/09/24 Second diagram for deliverable 2 creation
-> > * 07/09/24 Preparation for deliverable 2 presentation
-> > * 07/09/24 Publication of deliverable 2 on git hub's wiki
-> > * 08/09/24 Final details and last push of the funtionalities of the project before secondo deliverable 
+> > * 02/09/24 drafting of second weekly report
+> > * 03/09/24 Post model implementation 
+> > * 05/09/24 Post view, serializer and  url configuration
+> > * 06/09/24 
 
 
 > To improve
