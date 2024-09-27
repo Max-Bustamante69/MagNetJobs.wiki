@@ -4,12 +4,10 @@
 
 ## [Section 1. Delivery2 Template User Stories and Cone of Uncertainty	
 
-## [Section 2.	General aspects of delivery
+## Section 2: Evaluation Previous Sprint
 
-## Section 3: Evaluation Previous Sprint
+## [Section 3. Current Sprint Planning
 
-## [Section 4. Current Sprint Planning
+## [Section 4. Structural and Architectural Aspects of the Solution]
 
-## [Section 5. Structural and Architectural Aspects of the Solution]
-
-## [Section 6. Advances in Functionality and Demonstration]
+## [Section 5. Advances in Functionality and Demonstration]
