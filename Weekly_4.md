@@ -31,12 +31,12 @@
 
 
 > Week Schedule:
-> > * 02/09/24 weekly meeting, drafting of sixth weekly report
+> > * drafting of fourth weekly
+> >
 
 
-> > * 07/09/24 Preparation for deliverable 2 presentation
-> > * 07/09/24 Publication of deliverable 2 on git hub's wiki
-> > * 08/09/24 Final details and last push of the funtionalities of the project before secondo deliverable 
+
+
 
 
 > To improve: 
