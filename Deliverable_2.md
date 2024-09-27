@@ -6,7 +6,7 @@
 
 ## [Section 2: Evaluation Previous Sprint](Section_2.Evaluation_Previous_Sprint)
 
-## [Section 3. Current Sprint Planning]()
+## [Section 3. Current Sprint Planning](Section_3.Current_Sprint_Planning)
 
 ## [Section 4. Structural and Architectural Aspects of the Solution](Section_4.Structural_and_Architectural_Aspects_of_the_Solution)
 
