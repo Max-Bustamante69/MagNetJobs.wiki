@@ -8,6 +8,6 @@
 
 ## [Section 3. Current Sprint Planning
 
-## [Section 4. Structural and Architectural Aspects of the Solution]
+## [Section 4. Structural and Architectural Aspects of the Solution](Section_4.Structural_and_Architectural_Aspects_of_the_Solution)
 
 ## [Section 5. Advances in Functionality and Demonstration]
