@@ -20,8 +20,8 @@ MagNetJobs provides a social network to integrate into the MAGNETO job network e
 2. [Architecture and 50% of functionalities](Deliverable_2)
 
 # Weeklys
-1. [Weekly 1](Weekly_1)
-2. [Weekly 2](Weekly_2)
-3. [Weekly 3](Weekly_3)
-4. [Weekly 4](Weekly_4)
-5. [Weekly 5](Weekly_5)
+1. [Weekly 1: 26-08-24](Weekly_1)
+2. [Weekly 2: 02-09-24](Weekly_2)
+3. [Weekly 3: 09-09-24](Weekly_3)
+4. [Weekly 4: 16-09-24](Weekly_4)
+5. [Weekly 5: 23-08-24](Weekly_5)
