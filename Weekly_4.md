@@ -3,90 +3,75 @@
 # Jhon Fredy Alzate Duque
 
 > Last week activities: 
-> > * 26/08/24 weekly meeting, drafting of fifth weekly report
-> > * 26/08/24 implementation of the pytesseract python library for OCR
-> > * 27/08/24 implementation of the Character recognition with Pytesseract
-> > * 29/08/24 finish the implementation of text recogniton
-> > * 30/08/24 start with the image transcription implementation
-
-
+> > * 09/09/24 drafting of third weekly
+> > * 10/09/24 creation of class diagram for second deliverable
+> > * 11/09/24 updating of data model
 
 > Week Schedule: 
-> > * 02/09/24 weekly meeting, drafting of sixth weekly report
-> > * 07/09/24 Preparation for deliverable 2 presentation
-> > * 07/09/24 Publication of deliverable 2 on git hub's wiki
-> > * 08/09/24 Final details and last push of the funtionalities of the project before secondo deliverable 
+> > * 16/09/24 drafting of fourth weekly report
+> > * 17/09/24 load posts function
+> > * 18/09/24 wiki reorganization
+> > * 19/09/24 ER diagram final update
+> > * 20/09/24 drafting of first point for second deliverable
 
 
 > To improve: 
+> > * wiki for deliverable 2
+
 
 
 # Valeria Hornung Urrego 
 
 > Last week activities: 
-> > * 26/08/24 weekly meeting, drafting of fourth weekly report
-> > * 27/08/24 almost end with the text recognition library implementation
-> > * 29/08/24 finish the implementation of text recogniton
-> > * 30/08/24 start with the image transcription implementation
+> > * 09/09/24 drafting of third weekly
+> > * 10/09/24 Profile style update
+> > * 11/09/24 profile colllage implementation
+> > * 12/09/24 views update for users model
 
 
 > Week Schedule:
-> > * drafting of fourth weekly
-> >
-
-
-
-
+> > * 16/09/24 drafting of fourth weekly report
+> > * 17/09/24 drafting of fourth point for second deliverable
+> > * 18/09/24 update of feed style
 
 
 > To improve: 
-> > * Team meetings for feedback and organization
+> > * profile collage for reaal posts
 
 # Ana Sofia Alfonso Moncada
 
 > Last week activities:
-> > * 26/08/24 weekly meeting, drafting of fifth weekly report
-> > * 26/08/24 finish main functionality of text translation implementation
-> > * 27/08/24 sprint labels update onto github's backlog
-> > * 28/08/24 update home and register 
-> > * 29/08/24 start the change languages functionality for text translation implementation
+> > * 09/09/24 drafting of third weekly
+> > * 10/09/24 creation of post model, views, url and serializer
+> > * 11/09/24 publication post forum creation and comunication with backlog
+> > * 12/09/24 media files management
 
 > Week Schedule
-> > * 02/09/24 weekly meeting, drafting of sixth weekly report
-> > * 03/09/24 continue with the change languages functionality for text translation implementation
-> > * 04/09/24 Locate change languages button on home interface
-> > * 05/09/24 First diagram for deliverable 2 creation
-> > * 06/09/24 Second diagram for deliverable 2 creation
-> > * 07/09/24 Preparation for deliverable 2 presentation
-> > * 07/09/24 Publication of deliverable 2 on git hub's wiki
-> > * 08/09/24 Final details and last push of the funtionalities of the project before secondo deliverable 
+> > * 16/09/24 drafting of fourth weekly report
+> > * 17/09/24 creation of feed, publications visualize
+> > * 18/09/24 drafting of second, third and fifth point of second deliverable
 
 
 > To improve
-> > * Working hours
-> > * Team meetings for feedback and organization
+> > * pagination on feed
+> > * feed styles
 
 
 # Maximiliano Bustamante
 
 > Last week activities:
-> > * 26/08/24 weekly meeting, drafting of fifth weekly report
-> > * 26/08/24 finish main functionality of text translation implementation
-> > * 27/08/24 sprint labels update onto github's backlog
-> > * 28/08/24 update home and register 
-> > * 29/08/24 start the change languages functionality for text translation implementation
+> > * 09/09/24 drafting of third weekly
+> > * 10/09/24 navbar style update
+> > * 11/09/24 lucia implementation for login and signup
+> > * 12/09/24 update of post models and views (pagination, likes)
+> > * 13/09/24 update of users model for followers and id
 
 > Week Schedule
-> > * 02/09/24 weekly meeting, drafting of sixth weekly report
-> > * 03/09/24 continue with the change languages functionality for text translation implementation
-> > * 04/09/24 Locate change languages button on home interface
-> > * 05/09/24 First diagram for deliverable 2 creation
-> > * 06/09/24 Second diagram for deliverable 2 creation
-> > * 07/09/24 Preparation for deliverable 2 presentation
-> > * 07/09/24 Publication of deliverable 2 on git hub's wiki
-> > * 08/09/24 Final details and last push of the funtionalities of the project before secondo deliverable 
+> > * 16/09/24 drafting of fourth weekly report
+> > * 17/09/24 update of load posts function
+> > * 18/09/24 infinite scroll and pagination implementation on feed
 
 
 > To improve
-> > * Working hours
-> > * Team meetings for feedback and organization
+> > * Login and singup functionality
+> > * Project structure
