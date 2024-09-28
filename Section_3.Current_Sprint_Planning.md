@@ -22,5 +22,8 @@ To follow up on the project, a weekly weekly report was made from delivery #1, i
 ![POKER2](https://github.com/user-attachments/assets/3614a857-2ba9-4451-bd2e-a5c4ede8f606)
 
 * ## Weekly Meeting:
->*  [Weekly 1]())
-
+>*  [Weekly 1](Weekly_1)
+>*  [Weekly 2](Weekly_2)
+>*  [Weekly 3](Weekly_3)
+>*  [Weekly 4](Weekly_4)
+>*  [Weekly 5](Weekly_5)
