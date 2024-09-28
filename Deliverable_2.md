@@ -12,3 +12,5 @@
 
 ## [Section 5. Advances in Functionality and Demonstration](Section_5.Advances_in_Functionality_and_Demonstration)
 
+## [Section 6. Conclusions and Lessons Learned](Section_6.Conclusions_and_Lessons_Learned)
+
