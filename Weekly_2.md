@@ -3,86 +3,71 @@
 # Jhon Fredy Alzate Duque
 
 > Last week activities: 
-> > * 26/08/24 weekly meeting, drafting of fifth weekly report
-> > * 26/08/24 implementation of the pytesseract python library for OCR
-> > * 27/08/24 implementation of the Character recognition with Pytesseract
-> > * 29/08/24 finish the implementation of text recogniton
-> > * 30/08/24 start with the image transcription implementation
-
-
+> > * 26/08/24 weekly meeting, drafting of first weekly report
+> > * 27/08/24 first profile draft creation
+> > * 29/08/24 Next js, tailwind and shadcn investigation and apropiation
 
 > Week Schedule: 
-> > * 02/09/24 weekly meeting, drafting of sixth weekly report
-> > * 07/09/24 Preparation for deliverable 2 presentation
-> > * 07/09/24 Publication of deliverable 2 on git hub's wiki
-> > * 08/09/24 Final details and last push of the funtionalities of the project before secondo deliverable 
+> > * 02/09/24 Drafting of second weekly
+> > * 03/09/24 class diagram draft for second deliverable
+> > * 05/09/24 profile components installation from shadcn ui
+> > * 06/09/24 profile components integration
 
 
 > To improve: 
+> > * Branch uses for upadates
+> > * Schedule compilance
 
 
 # Valeria Hornung Urrego 
 
 > Last week activities: 
-> > * 26/08/24 weekly meeting, drafting of fourth weekly report
-> > * 27/08/24 almost end with the text recognition library implementation
-> > * 29/08/24 finish the implementation of text recogniton
-> > * 30/08/24 start with the image transcription implementation
-
+> > * 26/08/24 weekly meeting, drafting of first weekly report
+> > * 27/08/24 Readme creation for frontend and backend
+> > * 29/08/24 Next js, tailwind and shadcn investigation and apropiation
 
 > Week Schedule:
-> > * 02/09/24 weekly meeting, drafting of sixth weekly report
-
-
-> > * 07/09/24 Preparation for deliverable 2 presentation
-> > * 07/09/24 Publication of deliverable 2 on git hub's wiki
-> > * 08/09/24 Final details and last push of the funtionalities of the project before secondo deliverable 
-
+> > * 02/09/24 Drafting of second weekly
+> > * 03/09/24 Profile styles updating
+> > * 04/09/24 users model creation
+> > * 05/09/24 users view, serializer and url configuration
 
 > To improve: 
-> > * Team meetings for feedback and organization
+> > * views structure
 
 # Ana Sofia Alfonso Moncada
 
 > Last week activities:
-> > * 26/08/24 weekly meeting, drafting of fifth weekly report
-> > * 26/08/24 finish main functionality of text translation implementation
-> > * 27/08/24 sprint labels update onto github's backlog
-> > * 28/08/24 update home and register 
-> > * 29/08/24 start the change languages functionality for text translation implementation
+> > * 26/08/24 weekly meeting, drafting of first weekly report
+> > * 27/08/24 Data base diagram creation
+> > * 29/08/24 Next js, tailwind and shadcn investigation and apropiation
 
 > Week Schedule
-> > * 02/09/24 drafting of second weekly report
-> > * 03/09/24 Post model implementation 
-> > * 05/09/24 Post view, serializer and  url configuration
-> > * 06/09/24 
+> > * 02/09/24 Drafting of second weekly
+> > * 03/09/24 Navbar creation 
+> > * 04/09/24 Navbar redirection functions on existing pages
 
 
 > To improve
-> > * Working hours
-> > * Team meetings for feedback and organization
+> > * Time management
+> > * Navbar style
 
 
 # Maximiliano Bustamante
 
 > Last week activities:
-> > * 26/08/24 weekly meeting, drafting of fifth weekly report
-> > * 26/08/24 finish main functionality of text translation implementation
-> > * 27/08/24 sprint labels update onto github's backlog
-> > * 28/08/24 update home and register 
-> > * 29/08/24 start the change languages functionality for text translation implementation
+> > * 26/08/24 weekly meeting, drafting of first weekly report
+> > * 27/08/24 Data base server migration from AWS to Neon
+> > * 29/08/24 Implementation on automatic refresh on fetch requests
 
 > Week Schedule
-> > * 02/09/24 weekly meeting, drafting of sixth weekly report
-> > * 03/09/24 continue with the change languages functionality for text translation implementation
-> > * 04/09/24 Locate change languages button on home interface
-> > * 05/09/24 First diagram for deliverable 2 creation
-> > * 06/09/24 Second diagram for deliverable 2 creation
-> > * 07/09/24 Preparation for deliverable 2 presentation
-> > * 07/09/24 Publication of deliverable 2 on git hub's wiki
-> > * 08/09/24 Final details and last push of the funtionalities of the project before secondo deliverable 
-
+> > * 02/09/24 Drafting of second weekly
+> > * 03/09/24 Configuration od shadcn ui
+> > * 05/09/24 function for users information call on frontend
+> > * 06/09/24 reorganization of frontend structure
 
 > To improve
-> > * Working hours
-> > * Team meetings for feedback and organization
+> > * vunerabilities management
+> > * Team reports
+> > * Project structure
+
