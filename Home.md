@@ -25,3 +25,5 @@ MagNetJobs provides a social network to integrate into the MAGNETO job network e
 3. [Weekly 3: 09-09-24](Weekly_3)
 4. [Weekly 4: 16-09-24](Weekly_4)
 5. [Weekly 5: 23-08-24](Weekly_5)
+
+#Retrospective
