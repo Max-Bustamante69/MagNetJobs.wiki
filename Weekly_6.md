@@ -13,7 +13,7 @@
 
 > > * 30/09/24 drafting of sixth weekly report
 > > * 01/10/24 class diagram adjustments based on feedback
-> > * 02/10/24 ER diagram review and final touches
+> > * 02/10/24 development diagram review and final touches
 > > * 03/10/24 integration of latest updates into the wiki
 > > * 04/10/24 coding support on API documentation
 
