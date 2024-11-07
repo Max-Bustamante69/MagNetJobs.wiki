@@ -1,4 +1,4 @@
-# ESCUELA DE CIENCIAS APLICADAS E INGENIERÍAS-WEEKLY 5 ![image](https://github.com/user-attachments/assets/1d5e8158-0cd1-4103-b968-c5e05745a55c)
+# ESCUELA DE CIENCIAS APLICADAS E INGENIERÍAS-WEEKLY 6 ![image](https://github.com/user-attachments/assets/1d5e8158-0cd1-4103-b968-c5e05745a55c)
 
 # Jhon Fredy Alzate Duque
 
